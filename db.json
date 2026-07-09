@@ -1,0 +1,885 @@
+{
+  "users": [
+    {
+      "id": "u-1",
+      "username": "admin",
+      "email": "admin@hoima.go.ug",
+      "role": "Super Administrator",
+      "active": true
+    },
+    {
+      "id": "u-2",
+      "username": "finance_mgr",
+      "email": "finance@hoima.go.ug",
+      "role": "Finance Manager",
+      "active": true
+    },
+    {
+      "id": "u-3",
+      "username": "supervisor_1",
+      "email": "supervisor@hoima.go.ug",
+      "role": "Revenue Supervisor",
+      "active": true
+    },
+    {
+      "id": "u-4",
+      "username": "auditor_1",
+      "email": "auditor@hoima.go.ug",
+      "role": "Auditor",
+      "active": true
+    },
+    {
+      "id": "u-officer-1",
+      "username": "kato_moses",
+      "email": "kato.moses@hoima.go.ug",
+      "role": "Revenue Officer",
+      "division": "Kahoora Division",
+      "active": true
+    },
+    {
+      "id": "u-officer-2",
+      "username": "atugonza_mary",
+      "email": "atugonza.mary@hoima.go.ug",
+      "role": "Revenue Officer",
+      "division": "Central Division",
+      "active": true
+    },
+    {
+      "id": "u-officer-3",
+      "username": "ssewankambo_john",
+      "email": "ssewankambo.john@hoima.go.ug",
+      "role": "Revenue Officer",
+      "division": "Mparo Division",
+      "active": true
+    },
+    {
+      "id": "u-officer-4",
+      "username": "mugisa_robert",
+      "email": "mugisa.robert@hoima.go.ug",
+      "role": "Revenue Officer",
+      "division": "Busiisi Division",
+      "active": true
+    }
+  ],
+  "hotels": [
+    {
+      "id": "h-1",
+      "name": "Hoima Cultural Lodge",
+      "tin": "1002345892",
+      "owner": "Katusabe Jane",
+      "phone": "+256 772 123456",
+      "lat": 1.4283,
+      "lng": 31.3533,
+      "division": "Central Division",
+      "parish": "Bujumbura",
+      "license": "H-2026-081",
+      "status": "active"
+    },
+    {
+      "id": "h-2",
+      "name": "Crown Hotel Hoima",
+      "tin": "1009876541",
+      "owner": "Mugisha David",
+      "phone": "+256 701 987654",
+      "lat": 1.4335,
+      "lng": 31.3491,
+      "division": "Kahoora Division",
+      "parish": "Kijungu",
+      "license": "H-2026-042",
+      "status": "active"
+    },
+    {
+      "id": "h-3",
+      "name": "Miika Eco Resort Hotel",
+      "tin": "1014567890",
+      "owner": "Byaruhanga Charles",
+      "phone": "+256 782 456789",
+      "lat": 1.4421,
+      "lng": 31.3625,
+      "division": "Mparo Division",
+      "parish": "Mparo",
+      "license": "H-2026-015",
+      "status": "active"
+    },
+    {
+      "id": "h-4",
+      "name": "Kontiki Hotel Hoima",
+      "tin": "1005544332",
+      "owner": "Kabatoro Beatrice",
+      "phone": "+256 752 554433",
+      "lat": 1.4192,
+      "lng": 31.3411,
+      "division": "Busiisi Division",
+      "parish": "Kibingo",
+      "license": "H-2026-119",
+      "status": "active"
+    },
+    {
+      "id": "h-5",
+      "name": "Kijungu Hill Hotel",
+      "tin": "1012233445",
+      "owner": "Asaba John",
+      "phone": "+256 775 223344",
+      "lat": 1.4305,
+      "lng": 31.3512,
+      "division": "Kahoora Division",
+      "parish": "Kijungu",
+      "license": "H-2026-094",
+      "status": "active"
+    }
+  ],
+  "officers": [
+    {
+      "id": "ro-1",
+      "name": "Kato Moses",
+      "userId": "u-officer-1",
+      "posMachineId": "HCPOS-2026-001",
+      "division": "Kahoora Division",
+      "parish": "Kijungu",
+      "collectionArea": "Sector A",
+      "status": "active",
+      "phone": "+256 771 999111"
+    },
+    {
+      "id": "ro-2",
+      "name": "Atugonza Mary",
+      "userId": "u-officer-2",
+      "posMachineId": "HCPOS-2026-002",
+      "division": "Central Division",
+      "parish": "Bujumbura",
+      "collectionArea": "Central Market Zone",
+      "status": "active",
+      "phone": "+256 771 999222"
+    },
+    {
+      "id": "ro-3",
+      "name": "Ssewankambo John",
+      "userId": "u-officer-3",
+      "posMachineId": "HCPOS-2026-003",
+      "division": "Mparo Division",
+      "parish": "Mparo",
+      "collectionArea": "Mparo North",
+      "status": "active",
+      "phone": "+256 771 999333"
+    },
+    {
+      "id": "ro-4",
+      "name": "Mugisa Robert",
+      "userId": "u-officer-4",
+      "posMachineId": "HCPOS-2026-004",
+      "division": "Busiisi Division",
+      "parish": "Kibingo",
+      "collectionArea": "Kibingo West",
+      "status": "active",
+      "phone": "+256 771 999444"
+    }
+  ],
+  "pos_machines": [
+    {
+      "id": "pos-1",
+      "serialNumber": "HCPOS-2026-001",
+      "imei": "863245100092831",
+      "simNumber": "+256 781 112233",
+      "officerId": "ro-1",
+      "status": "online",
+      "lastSync": "2026-07-02T05:30:00.000Z",
+      "lat": 1.4335,
+      "lng": 31.3491
+    },
+    {
+      "id": "pos-2",
+      "serialNumber": "HCPOS-2026-002",
+      "imei": "863245100092832",
+      "simNumber": "+256 781 112234",
+      "officerId": "ro-2",
+      "status": "online",
+      "lastSync": "2026-07-02T06:15:00.000Z",
+      "lat": 1.4283,
+      "lng": 31.3533
+    },
+    {
+      "id": "pos-3",
+      "serialNumber": "HCPOS-2026-003",
+      "imei": "863245100092833",
+      "simNumber": "+256 781 112235",
+      "officerId": "ro-3",
+      "status": "online",
+      "lastSync": "2026-07-01T10:00:00.000Z",
+      "lat": 1.4421,
+      "lng": 31.3625
+    },
+    {
+      "id": "pos-4",
+      "serialNumber": "HCPOS-2026-004",
+      "imei": "863245100092834",
+      "simNumber": "+256 781 112236",
+      "officerId": "ro-4",
+      "status": "offline",
+      "lastSync": "2026-06-30T18:45:00.000Z",
+      "lat": 1.4192,
+      "lng": 31.3411
+    }
+  ],
+  "transactions": [
+    {
+      "id": "tx-1",
+      "receiptNumber": "HCRM-2026-0001",
+      "hotelId": "h-1",
+      "hotelName": "Hoima Cultural Lodge",
+      "officerId": "ro-2",
+      "officerName": "Atugonza Mary",
+      "posMachineId": "HCPOS-2026-002",
+      "posMachineIdDb": "pos-2",
+      "amount": 450000,
+      "paymentMethod": "Mobile Money",
+      "status": "Completed",
+      "revenueType": "Hotel Tax",
+      "gps": "1.4283, 31.3533",
+      "timestamp": "2026-07-02T05:10:00.000Z",
+      "syncedToIras": true,
+      "irasSyncTime": "2026-07-02T05:11:15.000Z"
+    },
+    {
+      "id": "tx-2",
+      "receiptNumber": "HCRM-2026-0002",
+      "hotelId": "h-2",
+      "hotelName": "Crown Hotel Hoima",
+      "officerId": "ro-1",
+      "officerName": "Kato Moses",
+      "posMachineId": "HCPOS-2026-001",
+      "posMachineIdDb": "pos-1",
+      "amount": 650000,
+      "paymentMethod": "Cash",
+      "status": "Completed",
+      "revenueType": "Hotel Tax",
+      "gps": "1.4335, 31.3491",
+      "timestamp": "2026-07-02T05:30:00.000Z",
+      "syncedToIras": true,
+      "irasSyncTime": "2026-07-02T05:32:00.000Z"
+    },
+    {
+      "id": "tx-3",
+      "receiptNumber": "HCRM-2026-0003",
+      "hotelId": "h-3",
+      "hotelName": "Miika Eco Resort Hotel",
+      "officerId": "ro-3",
+      "officerName": "Ssewankambo John",
+      "posMachineId": "HCPOS-2026-003",
+      "posMachineIdDb": "pos-3",
+      "amount": 1200000,
+      "paymentMethod": "Mobile Money",
+      "status": "Completed",
+      "revenueType": "Hotel Tax",
+      "gps": "1.4421, 31.3625",
+      "timestamp": "2026-07-01T09:45:00.000Z",
+      "syncedToIras": true,
+      "irasSyncTime": "2026-07-01T09:47:30.000Z"
+    },
+    {
+      "id": "tx-4",
+      "receiptNumber": "HCRM-2026-0004",
+      "hotelId": "h-4",
+      "hotelName": "Kontiki Hotel Hoima",
+      "officerId": "ro-4",
+      "officerName": "Mugisa Robert",
+      "posMachineId": "HCPOS-2026-004",
+      "posMachineIdDb": "pos-4",
+      "amount": 350000,
+      "paymentMethod": "Cash",
+      "status": "Completed",
+      "revenueType": "Hotel Tax",
+      "gps": "1.4192, 31.3411",
+      "timestamp": "2026-06-30T16:15:00.000Z",
+      "syncedToIras": false
+    },
+    {
+      "id": "tx-5",
+      "receiptNumber": "HCRM-2026-0005",
+      "hotelId": "h-5",
+      "hotelName": "Kijungu Hill Hotel",
+      "officerId": "ro-1",
+      "officerName": "Kato Moses",
+      "posMachineId": "HCPOS-2026-001",
+      "posMachineIdDb": "pos-1",
+      "amount": 280000,
+      "paymentMethod": "Card",
+      "status": "Completed",
+      "revenueType": "Hotel Tax",
+      "gps": "1.4305, 31.3512",
+      "timestamp": "2026-07-02T01:20:00.000Z",
+      "syncedToIras": true,
+      "irasSyncTime": "2026-07-02T01:21:45.000Z"
+    },
+    {
+      "id": "tx-6",
+      "receiptNumber": "HCRM-2026-0006",
+      "hotelId": "h-3",
+      "hotelName": "Miika Eco Resort Hotel",
+      "officerId": "ro-3",
+      "officerName": "Ssewankambo John",
+      "posMachineId": "HCPOS-2026-003",
+      "posMachineIdDb": "pos-3",
+      "amount": 1500000,
+      "paymentMethod": "Mobile Money",
+      "status": "Completed",
+      "revenueType": "Hotel Tax",
+      "gps": "1.4421, 31.3625",
+      "timestamp": "2026-07-02T03:15:00.000Z",
+      "syncedToIras": false
+    }
+  ],
+  "audit_logs": [
+    {
+      "id": "a-1783077079980-195",
+      "username": "admin",
+      "role": "Super Administrator",
+      "action": "User Logged In",
+      "target": "Central POS Management Console",
+      "ipAddress": "196.43.141.162",
+      "gps": "1.4335, 31.3491",
+      "timestamp": "2026-07-03T11:11:19.980Z"
+    },
+    {
+      "id": "a-1",
+      "username": "admin",
+      "role": "Super Administrator",
+      "action": "User Logged In",
+      "target": "Central Web Administration Console",
+      "ipAddress": "196.43.141.22",
+      "timestamp": "2026-07-02T06:00:00.000Z"
+    },
+    {
+      "id": "a-2",
+      "username": "kato_moses",
+      "role": "Revenue Officer",
+      "action": "POS Login Approved",
+      "target": "Device Serial HCPOS-2026-001",
+      "deviceId": "HCPOS-2026-001",
+      "ipAddress": "197.239.5.111",
+      "gps": "1.4335, 31.3491",
+      "timestamp": "2026-07-02T05:25:00.000Z"
+    },
+    {
+      "id": "a-3",
+      "username": "kato_moses",
+      "role": "Revenue Officer",
+      "action": "Tax Payment Captured",
+      "target": "Hotel Tax Collection Crown Hotel Hoima (UGX 650,000)",
+      "deviceId": "HCPOS-2026-001",
+      "ipAddress": "197.239.5.111",
+      "gps": "1.4335, 31.3491",
+      "timestamp": "2026-07-02T05:30:00.000Z"
+    },
+    {
+      "id": "a-4",
+      "username": "finance_mgr",
+      "role": "Finance Manager",
+      "action": "Viewed Revenue Report",
+      "target": "Weekly Revenue Statement (PDF Export)",
+      "ipAddress": "196.43.141.28",
+      "timestamp": "2026-07-02T05:45:00.000Z"
+    },
+    {
+      "id": "a-5",
+      "username": "supervisor_1",
+      "role": "Revenue Supervisor",
+      "action": "POS Device Status Scan",
+      "target": "Marked HCPOS-2026-004 as Offline",
+      "ipAddress": "196.43.141.44",
+      "timestamp": "2026-07-02T05:50:00.000Z"
+    }
+  ],
+  "iras_logs": [
+    {
+      "id": "il-1",
+      "type": "auth",
+      "status": "success",
+      "retries": 0,
+      "timestamp": "2026-07-02T00:00:00.000Z"
+    },
+    {
+      "id": "il-2",
+      "type": "payment",
+      "transactionId": "tx-1",
+      "status": "success",
+      "retries": 0,
+      "timestamp": "2026-07-02T05:11:15.000Z"
+    },
+    {
+      "id": "il-3",
+      "type": "payment",
+      "transactionId": "tx-2",
+      "status": "success",
+      "retries": 1,
+      "timestamp": "2026-07-02T05:32:00.000Z"
+    },
+    {
+      "id": "il-4",
+      "type": "payment",
+      "transactionId": "tx-3",
+      "status": "success",
+      "retries": 0,
+      "timestamp": "2026-07-01T09:47:30.000Z"
+    },
+    {
+      "id": "il-5",
+      "type": "payment",
+      "transactionId": "tx-4",
+      "status": "failed",
+      "errorMessage": "IRAS Gateway Connection Timeout (Retry Queue Activated)",
+      "retries": 3,
+      "timestamp": "2026-06-30T16:20:00.000Z"
+    },
+    {
+      "id": "il-6",
+      "type": "payment",
+      "transactionId": "tx-5",
+      "status": "success",
+      "retries": 0,
+      "timestamp": "2026-07-02T01:21:45.000Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n-1",
+      "title": "POS Machine Went Offline",
+      "message": "Device HCPOS-2026-004 assigned to Mugisa Robert has been offline for over 24 hours.",
+      "type": "warning",
+      "read": false,
+      "timestamp": "2026-07-01T18:45:00.000Z"
+    },
+    {
+      "id": "n-2",
+      "title": "Large Payment Collected",
+      "message": "Ssewankambo John processed a payment of UGX 1,500,000 on Miika Eco Resort Hotel.",
+      "type": "success",
+      "read": false,
+      "timestamp": "2026-07-02T03:15:00.000Z"
+    },
+    {
+      "id": "n-3",
+      "title": "IRAS Sync Delay Alert",
+      "message": "Transaction HCRM-2026-0004 could not synchronize with IRAS. Added to retry queue.",
+      "type": "error",
+      "read": true,
+      "timestamp": "2026-06-30T16:20:00.000Z"
+    }
+  ],
+  "system_settings": [
+    {
+      "id": "s-1",
+      "key": "iras_base_url",
+      "value": "https://api.iras.go.ug/v2/revenue",
+      "description": "Uganda Integrated Revenue Administration System Gateway API Endpoint."
+    },
+    {
+      "id": "s-2",
+      "key": "mfa_required",
+      "value": "false",
+      "description": "Enforce Multi-Factor Authentication for Finance and Super Admin roles."
+    },
+    {
+      "id": "s-3",
+      "key": "offline_sync_interval_mins",
+      "value": "15",
+      "description": "How often Android POS terminals attempt automatic synchronization."
+    },
+    {
+      "id": "s-4",
+      "key": "currency_code",
+      "value": "UGX",
+      "description": "Local currency display code."
+    }
+  ],
+  "taxpayers": [
+    {
+      "id": "tp-1",
+      "name": "Katusabe Jane",
+      "tin": "1002345892",
+      "email": "jane.k@hoimamarket.ug",
+      "phone": "+256 772 123456",
+      "address": "Bujumbura, Hoima",
+      "division": "Central Division",
+      "registeredAt": "2026-07-02T05:10:00.000Z"
+    },
+    {
+      "id": "tp-2",
+      "name": "Mugisha David",
+      "tin": "1009876541",
+      "email": "david.m@hoimahotels.co.ug",
+      "phone": "+256 701 987654",
+      "address": "Kijungu, Hoima",
+      "division": "Kahoora Division",
+      "registeredAt": "2026-07-02T05:30:00.000Z"
+    },
+    {
+      "id": "tp-3",
+      "name": "Byaruhanga Charles",
+      "tin": "1014567890",
+      "email": "charles.b@miikaeco.com",
+      "phone": "+256 782 456789",
+      "address": "Mparo, Hoima",
+      "division": "Mparo Division",
+      "registeredAt": "2026-07-01T10:00:00.000Z"
+    },
+    {
+      "id": "tp-4",
+      "name": "Kabatoro Beatrice",
+      "tin": "1005544332",
+      "email": "beatrice.k@kontiki.co.ug",
+      "phone": "+256 752 554433",
+      "address": "Kibingo, Hoima",
+      "division": "Busiisi Division",
+      "registeredAt": "2026-06-30T18:45:00.000Z"
+    },
+    {
+      "id": "tp-5",
+      "name": "Asaba John",
+      "tin": "1012233445",
+      "email": "john.a@kijunguhill.com",
+      "phone": "+256 775 223344",
+      "address": "Kijungu, Hoima",
+      "division": "Kahoora Division",
+      "registeredAt": "2026-07-02T01:20:00.000Z"
+    }
+  ],
+  "businesses": [
+    {
+      "id": "biz-1",
+      "taxpayerId": "tp-1",
+      "name": "Hoima Cultural Lodge",
+      "licenseNumber": "H-2026-081",
+      "type": "Hotel",
+      "division": "Central Division",
+      "status": "Active",
+      "registeredAt": "2026-07-02T05:10:00.000Z"
+    },
+    {
+      "id": "biz-2",
+      "taxpayerId": "tp-2",
+      "name": "Crown Hotel Hoima",
+      "licenseNumber": "H-2026-042",
+      "type": "Hotel",
+      "division": "Kahoora Division",
+      "status": "Active",
+      "registeredAt": "2026-07-02T05:30:00.000Z"
+    },
+    {
+      "id": "biz-3",
+      "taxpayerId": "tp-3",
+      "name": "Miika Eco Resort Hotel",
+      "licenseNumber": "H-2026-015",
+      "type": "Hotel",
+      "division": "Mparo Division",
+      "status": "Active",
+      "registeredAt": "2026-07-01T10:00:00.000Z"
+    },
+    {
+      "id": "biz-4",
+      "taxpayerId": "tp-4",
+      "name": "Kontiki Hotel Hoima",
+      "licenseNumber": "H-2026-119",
+      "type": "Hotel",
+      "division": "Busiisi Division",
+      "status": "Active",
+      "registeredAt": "2026-06-30T18:45:00.000Z"
+    },
+    {
+      "id": "biz-5",
+      "taxpayerId": "tp-5",
+      "name": "Kijungu Hill Hotel",
+      "licenseNumber": "H-2026-094",
+      "type": "Hotel",
+      "division": "Kahoora Division",
+      "status": "Active",
+      "registeredAt": "2026-07-02T01:20:00.000Z"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "asm-1",
+      "invoiceId": "inv-1",
+      "taxpayerId": "tp-1",
+      "assessmentType": "Local Hotel Tax",
+      "amount": 450000,
+      "status": "Approved",
+      "assessmentDate": "2026-07-02T05:10:00.000Z"
+    },
+    {
+      "id": "asm-2",
+      "invoiceId": "inv-2",
+      "taxpayerId": "tp-2",
+      "assessmentType": "Local Hotel Tax",
+      "amount": 650000,
+      "status": "Approved",
+      "assessmentDate": "2026-07-02T05:30:00.000Z"
+    },
+    {
+      "id": "asm-3",
+      "invoiceId": "inv-3",
+      "taxpayerId": "tp-3",
+      "assessmentType": "Local Hotel Tax",
+      "amount": 1200000,
+      "status": "Approved",
+      "assessmentDate": "2026-07-01T10:00:00.000Z"
+    },
+    {
+      "id": "asm-4",
+      "invoiceId": "inv-4",
+      "taxpayerId": "tp-4",
+      "assessmentType": "Local Hotel Tax",
+      "amount": 350000,
+      "status": "Approved",
+      "assessmentDate": "2026-06-30T18:45:00.000Z"
+    },
+    {
+      "id": "asm-5",
+      "invoiceId": "inv-5",
+      "taxpayerId": "tp-5",
+      "assessmentType": "Local Hotel Tax",
+      "amount": 500000,
+      "status": "Approved",
+      "assessmentDate": "2026-07-02T01:20:00.000Z"
+    },
+    {
+      "id": "asm-6",
+      "invoiceId": "inv-6",
+      "taxpayerId": "tp-5",
+      "assessmentType": "Trading License",
+      "amount": 280000,
+      "status": "Approved",
+      "assessmentDate": "2026-07-03T09:00:00.000Z"
+    },
+    {
+      "id": "asm-7",
+      "invoiceId": "inv-7",
+      "taxpayerId": "tp-4",
+      "assessmentType": "Property Tax",
+      "amount": 450000,
+      "status": "Pending",
+      "assessmentDate": "2026-07-04T11:00:00.000Z"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "inv-1",
+      "invoiceNumber": "INV-2026-0001",
+      "taxpayerId": "tp-1",
+      "taxpayerName": "Katusabe Jane",
+      "businessId": "biz-1",
+      "businessName": "Hoima Cultural Lodge",
+      "assessmentId": "asm-1",
+      "amount": 450000,
+      "paidAmount": 450000,
+      "outstandingBalance": 0,
+      "dueDate": "2026-07-16T05:10:00.000Z",
+      "createdDate": "2026-07-02T05:10:00.000Z",
+      "status": "Paid",
+      "officerId": "ro-2",
+      "officerName": "Atugonza Mary",
+      "paymentHistory": [
+        {
+          "id": "pm-1",
+          "invoiceId": "inv-1",
+          "amount": 450000,
+          "paymentMethod": "Mobile Money",
+          "receiptNumber": "HCRM-2026-0001",
+          "timestamp": "2026-07-02T05:11:15.000Z"
+        }
+      ]
+    },
+    {
+      "id": "inv-2",
+      "invoiceNumber": "INV-2026-0002",
+      "taxpayerId": "tp-2",
+      "taxpayerName": "Mugisha David",
+      "businessId": "biz-2",
+      "businessName": "Crown Hotel Hoima",
+      "assessmentId": "asm-2",
+      "amount": 650000,
+      "paidAmount": 650000,
+      "outstandingBalance": 0,
+      "dueDate": "2026-07-16T05:30:00.000Z",
+      "createdDate": "2026-07-02T05:30:00.000Z",
+      "status": "Paid",
+      "officerId": "ro-1",
+      "officerName": "Kato Moses",
+      "paymentHistory": [
+        {
+          "id": "pm-2",
+          "invoiceId": "inv-2",
+          "amount": 650000,
+          "paymentMethod": "Cash",
+          "receiptNumber": "HCRM-2026-0002",
+          "timestamp": "2026-07-02T05:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "inv-3",
+      "invoiceNumber": "INV-2026-0003",
+      "taxpayerId": "tp-3",
+      "taxpayerName": "Byaruhanga Charles",
+      "businessId": "biz-3",
+      "businessName": "Miika Eco Resort Hotel",
+      "assessmentId": "asm-3",
+      "amount": 1200000,
+      "paidAmount": 1200000,
+      "outstandingBalance": 0,
+      "dueDate": "2026-07-15T10:00:00.000Z",
+      "createdDate": "2026-07-01T10:00:00.000Z",
+      "status": "Paid",
+      "officerId": "ro-3",
+      "officerName": "Ssewankambo John",
+      "paymentHistory": [
+        {
+          "id": "pm-3",
+          "invoiceId": "inv-3",
+          "amount": 1200000,
+          "paymentMethod": "Mobile Money",
+          "receiptNumber": "HCRM-2026-0003",
+          "timestamp": "2026-07-01T09:47:30.000Z"
+        }
+      ]
+    },
+    {
+      "id": "inv-4",
+      "invoiceNumber": "INV-2026-0004",
+      "taxpayerId": "tp-4",
+      "taxpayerName": "Kabatoro Beatrice",
+      "businessId": "biz-4",
+      "businessName": "Kontiki Hotel Hoima",
+      "assessmentId": "asm-4",
+      "amount": 350000,
+      "paidAmount": 150000,
+      "outstandingBalance": 200000,
+      "dueDate": "2026-07-14T18:45:00.000Z",
+      "createdDate": "2026-06-30T18:45:00.000Z",
+      "status": "Pending",
+      "officerId": "ro-4",
+      "officerName": "Mugisa Robert",
+      "paymentHistory": [
+        {
+          "id": "pm-4",
+          "invoiceId": "inv-4",
+          "amount": 150000,
+          "paymentMethod": "Cash",
+          "receiptNumber": "HCRM-2026-0004",
+          "timestamp": "2026-06-30T18:50:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "inv-5",
+      "invoiceNumber": "INV-2026-0005",
+      "taxpayerId": "tp-5",
+      "taxpayerName": "Asaba John",
+      "businessId": "biz-5",
+      "businessName": "Kijungu Hill Hotel",
+      "assessmentId": "asm-5",
+      "amount": 500000,
+      "paidAmount": 0,
+      "outstandingBalance": 500000,
+      "dueDate": "2026-06-15T01:20:00.000Z",
+      "createdDate": "2026-06-01T01:20:00.000Z",
+      "status": "Overdue",
+      "officerId": "ro-1",
+      "officerName": "Kato Moses",
+      "paymentHistory": []
+    },
+    {
+      "id": "inv-6",
+      "invoiceNumber": "INV-2026-0006",
+      "taxpayerId": "tp-5",
+      "taxpayerName": "Asaba John",
+      "businessId": "biz-5",
+      "businessName": "Kijungu Hill Hotel",
+      "assessmentId": "asm-6",
+      "amount": 280000,
+      "paidAmount": 0,
+      "outstandingBalance": 280000,
+      "dueDate": "2026-07-17T09:00:00.000Z",
+      "createdDate": "2026-07-03T09:00:00.000Z",
+      "status": "Approved",
+      "officerId": "ro-1",
+      "officerName": "Kato Moses",
+      "paymentHistory": []
+    },
+    {
+      "id": "inv-7",
+      "invoiceNumber": "INV-2026-0007",
+      "taxpayerId": "tp-4",
+      "taxpayerName": "Kabatoro Beatrice",
+      "businessId": "biz-4",
+      "businessName": "Kontiki Hotel Hoima",
+      "assessmentId": "asm-7",
+      "amount": 450000,
+      "paidAmount": 0,
+      "outstandingBalance": 450000,
+      "dueDate": "2026-07-18T11:00:00.000Z",
+      "createdDate": "2026-07-04T11:00:00.000Z",
+      "status": "Draft",
+      "officerId": "ro-4",
+      "officerName": "Mugisa Robert",
+      "paymentHistory": []
+    }
+  ],
+  "invoice_audit_logs": [
+    {
+      "id": "ial-1",
+      "invoiceId": "inv-1",
+      "invoiceNumber": "INV-2026-0001",
+      "username": "admin",
+      "role": "Super Administrator",
+      "action": "Invoice Created",
+      "details": "Invoice INV-2026-0001 created automatically from POS sync.",
+      "timestamp": "2026-07-02T05:10:00.000Z"
+    },
+    {
+      "id": "ial-2",
+      "invoiceId": "inv-1",
+      "invoiceNumber": "INV-2026-0001",
+      "username": "kato_moses",
+      "role": "Revenue Officer",
+      "action": "Invoice Paid",
+      "details": "Payment of UGX 450,000 processed via Mobile Money.",
+      "timestamp": "2026-07-02T05:11:15.000Z"
+    },
+    {
+      "id": "ial-3",
+      "invoiceId": "inv-4",
+      "invoiceNumber": "INV-2026-0004",
+      "username": "admin",
+      "role": "Super Administrator",
+      "action": "Invoice Created",
+      "details": "Invoice INV-2026-0004 generated.",
+      "timestamp": "2026-06-30T18:45:00.000Z"
+    }
+  ],
+  "handovers": [
+    {
+      "id": "ho-1",
+      "posMachineId": "HCPOS-2026-002",
+      "officerId": "ro-2",
+      "officerName": "Atugonza Mary",
+      "amountExpected": 450000,
+      "amountHandedOver": 450000,
+      "difference": 0,
+      "handoverDate": "2026-07-02T05:20:00.000Z",
+      "status": "Approved",
+      "approvedAt": "2026-07-02T05:40:00.000Z",
+      "approvedBy": "admin"
+    },
+    {
+      "id": "ho-2",
+      "posMachineId": "HCPOS-2026-001",
+      "officerId": "ro-1",
+      "officerName": "Kato Moses",
+      "amountExpected": 930000,
+      "amountHandedOver": 930000,
+      "difference": 0,
+      "handoverDate": "2026-07-02T06:00:00.000Z",
+      "status": "Pending"
+    }
+  ]
+}

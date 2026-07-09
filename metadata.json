@@ -1,0 +1,6 @@
+{
+  "name": "Hoima City POS Revenue Management System",
+  "description": "Enterprise Cloud-based POS Revenue Management System for Hoima City Council (Uganda) to manage Hotel Tax collection, POS devices, revenue officers, and IRAS synchronization.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
